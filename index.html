@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECH | Alana Zhang</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="logo-art" aria-label="Alana's artistic logo">
+      <div class="planet-grid"></div>
+      <div class="orbit"></div>
+      <div class="mini-earth"></div>
+      <div class="sunrise"></div>
+    </div>
+    <div class="brand-wrap">
+      <h1>TECH</h1>
+      <p class="tag">create • play • learn</p>
+    </div>
+    <div class="byline">By: Alana Zhang</div>
+  </header>
+
+  <main class="dashboard">
+    <section class="card todo-card">
+      <div class="card-title">TO DO:</div>
+      <form id="todoForm" class="todo-form">
+        <input id="todoInput" type="text" placeholder="Add a task..." maxlength="80" />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="todoList" class="todo-list"></ul>
+    </section>
+
+    <section class="card chatbot-card">
+      <div class="card-title">CHATBOT</div>
+      <div id="chatMessages" class="chat-messages">
+        <div class="bubble bot">Hello, how may I help you?</div>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <section class="card reaction-card">
+      <div class="card-title">REACTION GAME</div>
+      <div class="reaction-stats">
+        <span>Played: <b id="played">0</b></span>
+        <span>Average: <b id="average">—</b></span>
+        <span>High score: <b id="best">—</b></span>
+      </div>
+      <div id="reactionArea" class="reaction-area">Press START</div>
+      <button id="reactionStart" class="wide-btn">START!</button>
+    </section>
+
+    <section class="card particle-card">
+      <div class="card-title">PARTICLE GAME</div>
+      <div class="particle-controls">
+        <label>Gravity <input id="gravity" type="range" min="0" max="1.2" step="0.05" value="0.25" /></label>
+        <label>Particles <input id="particleCount" type="range" min="10" max="160" step="10" value="60" /></label>
+        <button id="resetParticles" type="button">Reset</button>
+      </div>
+      <canvas id="particleCanvas" width="600" height="320"></canvas>
+      <p class="hint">Move your mouse over the box to push the particles.</p>
+    </section>
+
+    <section class="card journal-card">
+      <div class="card-title journal-title">JOURNAL</div>
+      <textarea id="journal" placeholder="Write your thoughts, ideas, goals, or favorite moments here..."></textarea>
+      <div class="journal-footer">
+        <span id="saveStatus">Saved automatically</span>
+        <button id="clearJournal" type="button">Clear</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Designed from Alana Zhang's original hand-drawn concept.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
